@@ -21,9 +21,9 @@
       char: { lid: 'laudun gehitua', mix: 'zazpidun minorra', fri: 'bidun minorra', dor: 'seidun maiorra' },
       charIs: (n, i) => `Nota bereizgarria: ${n} (${i})`, noChar: { jon: 'Eskala maiorra: modo maiorren erreferentzia', eol: 'Eskala minor naturala: modo minorren erreferentzia' },
       swap: (a, b, m) => `${a} ${m} idazteko alterazio bikoitzak beharko lirateke. Horregatik, soinu bera duen ${b} ${m} agertzen da.`,
-      altStaff: 'Eskala pentagraman, mailen arteko tonuekin', altKbd: 'Eskala teklatuan',
+      altStaff: 'Eskala pentagraman, graduen arteko tonuekin', altKbd: 'Eskala teklatuan',
       knowTitle: 'Nola identifikatu?',
-      knowLead: 'Joniarra eta eoliarra bat datoz modo maiorrarekin eta modo minor naturalarekin. Musika tonalez inguratuta bizi garenez, horiek ditugu barneratuen, eta gainerakoak haiekin alderatzeko joera dugu. Gakoa nota bereizgarrian dago: erreferentziazko eskalarekin alderatuta aldatzen den mailan.',
+      knowLead: 'Joniarra eta eoliarra bat datoz modo maiorrarekin eta modo minor naturalarekin. Musika tonalez inguratuta bizi garenez, horiek ditugu barneratuen, eta gainerakoak haiekin alderatzeko joera dugu. Gakoa nota bereizgarrian dago: erreferentziazko eskalarekin alderatuta aldatzen den graduan.',
       cards: {
         jon: ['Betiko eskala maiorra', 'Hau da gure abiapuntua. Beste bi modo maiorrak honekin alderatuko ditugu.'],
         lid: ['Joniarra, baina <em>laudun gehituarekin</em>', 'Joniarra baino argitsuagoa da, airean esekita balego bezala.'],
