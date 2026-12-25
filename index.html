@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modoen teoria</title>
+<meta name="claude:search" content="Página de teoría sobre los modos naturales en euskera y castellano. Explica brevemente su historia, deja elegir una fundamental y un modo para verlo en el pentagrama y en un teclado y escucharlo subiendo y bajando, con la nota característica en rojo, y enseña a reconocer cada modo comparándolo con el mayor o el menor natural. Aspecto moderno en tonos azules.">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="stylesheet" href="css/estiloa.css?v=2">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="bar"><h1 data-t="title"></h1>
+    <div class="lang" role="group" aria-label="Hizkuntza / Idioma"><button type="button" data-lang="eu">Euskara</button><button type="button" data-lang="es">Castellano</button></div></div>
+  <div class="intro" id="intro"></div>
+</div></header>
+
+<main class="wrap">
+  <section class="lab" id="lab">
+    <div class="choose">
+      <fieldset><legend data-t="root"></legend><div class="roots" id="roots"></div></fieldset>
+      <fieldset><legend data-t="mode"></legend><div class="modes" id="modes"></div></fieldset>
+    </div>
+    <div class="now"><h2 id="name" aria-live="polite"></h2><p id="char"></p>
+      <button type="button" id="play" class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="playIco" fill="currentColor"/></svg><span id="playTxt"></span></button></div>
+    <p class="swap" id="swap" role="status" hidden></p>
+    <div class="scroll"><div id="staff"></div></div>
+    <div id="kbd"></div>
+    <p class="legend"><span><i class="ton"></i><span data-t="tonic"></span></span><span id="legChar"><i class="cha"></i><span data-t="charNote"></span></span><span data-t="steps"></span></p>
+  </section>
+
+  <section class="know">
+    <h2 data-t="knowTitle"></h2>
+    <p class="lead" data-t="knowLead"></p>
+    <div id="cards"></div>
+    <p class="loc" id="loc"></p>
+  </section>
+</main>
+<script src="js/glifoak.js?v=2"></script>
+<script src="js/modoak.js?v=1"></script>
+<script src="js/teoria.js?v=2"></script>
+</body>
+</html>
